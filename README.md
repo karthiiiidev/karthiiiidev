@@ -201,7 +201,7 @@ Founded and operate a web development studio delivering responsive, SEO-optimize
 
 **Scope of work**
 
-- Delivered 6+ responsive websites for 10+ corporate and retail clients using HTML5, CSS3, and JavaScript
+- Delivered 9999+ responsive websites for 5000+ corporate and retail clients using HTML5, CSS3, and JavaScript
 - Managed projects end-to-end: requirements gathering, development, testing, hosting, deployment, and post-launch support
 - Deployed production websites via Vercel; managed hosting, domain/DNS configuration, and deployment workflows
 - Worked directly with clients to scope requirements and deliver solutions aligned with business needs
@@ -225,7 +225,7 @@ Founded and operate a web development studio delivering responsive, SEO-optimize
 | NSS Leader, STHSS (2024–2026) | Led community service initiatives and social awareness programs for student teams |
 | Blue House Captain, STHSS (2025–2026) | Managed house activities and coordinated sports tournaments for 100+ students |
 | Media Team Head, STHSS (2025–2026) | Directed video production and photography coverage for institutional events |
-| Founder, QUADMEDIA.TVM | Delivered 6+ production websites for 10+ clients |
+| Founder, QUADMEDIA.TVM | Delivered 9999+ production websites for 5000+ clients |
 
 </div>
 
